@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- White circular background with double border -->
+  <circle cx="100" cy="100" r="96" fill="#ffffff" stroke="#d97706" stroke-width="3"/>
+  <circle cx="100" cy="100" r="90" fill="#ffffff" stroke="#dc2626" stroke-width="4"/>
+  
+  <!-- Group of 5 hands forming a 5-pointed star -->
+  <g transform="translate(100,100)">
+    <!-- Yellow star background glow -->
+    <polygon points="0,-48 14,-15 46,-15 20,5 30,38 0,18 -30,38 -20,5 -46,-15 -14,-15" fill="#f59e0b"/>
+    
+    <!-- 5 stylized hand elements angled at 0, 72, 144, 216, 288 degrees -->
+    <!-- Hand 1 (Top) -->
+    <g transform="rotate(0)">
+      <path d="M -8,-58 C -2,-58 12,-48 18,-35 C 22,-26 22,-18 18,-10 C 14,-2 2,-6 -8,-15 C -14,-21 -18,-35 -18,-45 C -18,-54 -14,-58 -8,-58 Z" fill="#dc2626"/>
+      <path d="M -5,-52 L 10,-38 M -7,-46 L 6,-32 M -9,-40 L 2,-26" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+
+    <!-- Hand 2 -->
+    <g transform="rotate(72)">
+      <path d="M -8,-58 C -2,-58 12,-48 18,-35 C 22,-26 22,-18 18,-10 C 14,-2 2,-6 -8,-15 C -14,-21 -18,-35 -18,-45 C -18,-54 -14,-58 -8,-58 Z" fill="#dc2626"/>
+      <path d="M -5,-52 L 10,-38 M -7,-46 L 6,-32 M -9,-40 L 2,-26" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+
+    <!-- Hand 3 -->
+    <g transform="rotate(144)">
+      <path d="M -8,-58 C -2,-58 12,-48 18,-35 C 22,-26 22,-18 18,-10 C 14,-2 2,-6 -8,-15 C -14,-21 -18,-35 -18,-45 C -18,-54 -14,-58 -8,-58 Z" fill="#dc2626"/>
+      <path d="M -5,-52 L 10,-38 M -7,-46 L 6,-32 M -9,-40 L 2,-26" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+
+    <!-- Hand 4 -->
+    <g transform="rotate(216)">
+      <path d="M -8,-58 C -2,-58 12,-48 18,-35 C 22,-26 22,-18 18,-10 C 14,-2 2,-6 -8,-15 C -14,-21 -18,-35 -18,-45 C -18,-54 -14,-58 -8,-58 Z" fill="#dc2626"/>
+      <path d="M -5,-52 L 10,-38 M -7,-46 L 6,-32 M -9,-40 L 2,-26" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+
+    <!-- Hand 5 -->
+    <g transform="rotate(288)">
+      <path d="M -8,-58 C -2,-58 12,-48 18,-35 C 22,-26 22,-18 18,-10 C 14,-2 2,-6 -8,-15 C -14,-21 -18,-35 -18,-45 C -18,-54 -14,-58 -8,-58 Z" fill="#dc2626"/>
+      <path d="M -5,-52 L 10,-38 M -7,-46 L 6,-32 M -9,-40 L 2,-26" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

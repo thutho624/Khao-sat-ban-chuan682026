@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Trần Thị Phương Anh",
+    "position": "Chuyên viên Chi nhánh VP ĐK Đất đai",
+    "image": "/images/Canbo5.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Nguyễn Quang Được",
+    "position": "Chuyên viên Lĩnh vực Nội vụ - Khoa học và Công nghệ - Chứng thực",
+    "image": "/images/canbo2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Nguyễn Thị Hường",
+    "position": "Chuyên viên Lĩnh vực Tư pháp - Hộ tịch",
+    "image": "/images/canbo3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Vũ Văn Dương",
+    "position": "Chuyên viên Lĩnh vực Đất đai, xây dựng, nông nghiệp và môi trường",
+    "image": "/images/canbo4.jpg?v=3"
+  },
+  {
+    "id": 5,
+    "name": "Vũ Thị Hà Trang",
+    "position": "Chuyên viên Bảo hiểm xã hội",
+    "image": "/images/canbo6.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Nguyễn Thị Hà",
+    "position": "Chuyên viên Lĩnh vực Y tế - Văn hóa",
+    "image": "/images/canbo1.jpg"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ KIẾN THỤY",
+  "description": "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ KIẾN THỤY - Hành chính phục vụ. Hệ thống đánh giá mức độ hài lòng của công dân đối với cán bộ công chức.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
